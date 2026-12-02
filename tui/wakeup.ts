@@ -25,9 +25,9 @@ function printBannerWithShadow(ascii: string) {
 export async function runWakeup() {
   let ascii: string;
   try {
-    ascii = figlet.textSync("frittyXclaw", { font: BANNER_FONT });
+    ascii = figlet.textSync("frittyclaw", { font: BANNER_FONT });
   } catch (error) {
-    ascii = figlet.textSync("frittyXclaw", { font: "Standard" });
+    ascii = figlet.textSync("frittyclaw", { font: "Standard" });
   }
 
   printBannerWithShadow(ascii);
