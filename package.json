@@ -19,12 +19,14 @@
   "dependencies": {
     "@clack/core": "^1.6.0",
     "@clack/prompts": "^1.9.0",
+    "@mendable/firecrawl-js": "^4.58.0",
     "@openrouter/ai-sdk-provider": "^3.1.0",
     "ai": "^7.0.187",
     "chalk": "^6.0.1",
     "commander": "^15.1.0",
     "diff": "^9.0.0",
     "figlet": "^1.13.0",
+    "firecrawl": "^4.58.0",
     "marked": "^18.4.0",
     "marked-terminal": "^8.0.1"
   }
