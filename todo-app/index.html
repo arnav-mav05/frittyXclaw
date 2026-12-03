@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>Todo <span>App</span></h1>
+            <div class="stats">
+                <span class="stats-count">0</span> items left
+            </div>
+        </header>
+
+        <section class="main" id="main">
+            <input 
+                class="new-todo" 
+                type="text" 
+                placeholder="What needs to be done?"
+                autofocus
+            >
+            <button class="add-btn" aria-label="Add task">Add</button>
+        </section>
+
+        <section class="filters">
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </section>
+
+        <ul class="todo-list" id="todoList"></ul>
+
+        <footer class="clearfix">
+            <button class="clear-completed" style="display: none;">Clear completed</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
