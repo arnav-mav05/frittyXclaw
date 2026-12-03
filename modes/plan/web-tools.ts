@@ -7,9 +7,17 @@ let client: Firecrawl | null = null;
 
 function getClient(): Firecrawl {
   if (client) return client;
-  client = new Firecrawl({
-    apiKey: process.env.FIRECRAWL_API_KEY,
-  });
+
+  const apiKey = process.env.FIRECRAWL_API_KEY;
+
+  if (!apiKey) {
+    throw new Error(
+      "FIRECRAWL_API_KEY is missing. Please configure it in your .env file.",
+    );
+  }
+
+  client = new Firecrawl({ apiKey });
+
   return client;
 }
 
