@@ -2,6 +2,8 @@
 
 import { Command } from "commander";
 import { runWakeup } from "./tui/wakeup";
+import { runSetup } from "./config/setup";
+import { loadConfigIntoEnv } from "./config/config";
 
 const program = new Command();
 
@@ -17,4 +19,13 @@ program
     await runWakeup()
   });
 
+program
+  .command("setup")
+  .description("configure FrittyXClaw API keys")
+  .action(async () => {
+    await runSetup();
+  });
+  
+  loadConfigIntoEnv();
+  
 await program.parseAsync(process.argv);
