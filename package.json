@@ -1,7 +1,6 @@
-
 {
   "name": "frittyxclaw",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "FrittyXClaw - A personal AI agent CLI with interactive terminal and Telegram modes.",
   "homepage": "https://github.com/arnav-mav05/frittyXclaw#readme",
   "repository": {
